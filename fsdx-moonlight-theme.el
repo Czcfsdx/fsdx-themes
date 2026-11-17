@@ -44,6 +44,8 @@
        (base8  "#b4c2f0")
 
        (lavender      "#9ba6db")
+       (periwinkle    "#a5b4fc")
+       (slate         "#383e5c")
        (dark-red      "#ff5370")
        (red           "#ff757f")
        (light-red     "#ff98a4")
@@ -64,11 +66,10 @@
        (dark-cyan     "#86e1fc")
        (maroon        "#893f45")
 
-       (border-color  "#383e5c")
-       (comment-color "#a5b4fc")
+       (border-color  slate)
+       (comment-color periwinkle)
        (context-color lavender)
        (number-color  orange)
-       (region-color  "#383e5c")
        (vc-add-color   teal)
        (vc-delete-color red)
        (vc-change-color orange))
@@ -95,7 +96,7 @@
    `(link-visited        ((t (:inherit link :foreground ,magenta))))
    `(match               ((t (:foreground ,green :background ,base0))))
    `(mouse               ((t (:background ,bg :foreground ,fg))))
-   `(region              ((t (:background ,region-color :extend t :distant-foreground ,(fsdx-themes--darken fg 0.2)))))
+   `(region              ((t (:background ,slate :extend t :distant-foreground ,(fsdx-themes--darken fg 0.2)))))
    `(secondary-selection ((t (:background ,base5 :extend t))))
    `(shadow              ((t (:foreground ,base5))))
    `(success             ((t (:foreground ,green))))
@@ -586,7 +587,7 @@
    `(smerge-upper           ((t (:inherit diff-removed))))
 
    ;; Symbol-Overlay
-   `(symbol-overlay-default-face ((t (:background ,(fsdx-themes--darken region-color 0.2) :distant-foreground ,fg-alt))))
+   `(symbol-overlay-default-face ((t (:background ,(fsdx-themes--darken slate 0.2) :distant-foreground ,fg-alt))))
    `(symbol-overlay-face-1       ((t (:background ,red :foreground ,bg))))
    `(symbol-overlay-face-2       ((t (:background ,orange :foreground ,bg))))
    `(symbol-overlay-face-3       ((t (:background ,green :foreground ,bg))))
