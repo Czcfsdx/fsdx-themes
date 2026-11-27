@@ -66,13 +66,13 @@
        (dark-cyan     "#86e1fc")
        (maroon        "#893f45")
 
-       (border-color  slate)
-       (comment-color periwinkle)
-       (context-color lavender)
-       (number-color  orange)
-       (vc-add-color   teal)
-       (vc-delete-color red)
-       (vc-change-color orange))
+       (border-color     slate)
+       (comment-color    periwinkle)
+       (context-color    lavender)
+       (number-color     orange)
+       (vc-add-color     teal)
+       (vc-delete-color  red)
+       (vc-change-color  orange))
 
   (custom-theme-set-variables
    'fsdx-moonlight
@@ -320,7 +320,7 @@
    `(eshell-ls-special    ((t (:foreground ,violet))))
    `(eshell-ls-symlink    ((t (:foreground ,cyan))))
    `(eshell-ls-unreadable ((t (:foreground ,base5))))
-   `(eshell-prompt         ((t (:foreground ,blue :weight bold))))
+   `(eshell-prompt        ((t (:foreground ,blue :weight bold))))
 
    ;; hi-lock
    `(hi-aquamarine ((t (:background ,cyan :foreground ,fg))))
@@ -366,7 +366,7 @@
    `(nerd-icons-lpurple             ((t (:foreground ,light-magenta))))
    `(nerd-icons-lred                ((t (:foreground ,light-red))))
    `(nerd-icons-lsilver             ((t (:foreground ,(fsdx-themes--lighten lavender 0.3)))))
-   `(nerd-icons-lsilver             ((t (:foreground ,lavender))))
+   `(nerd-icons-silver              ((t (:foreground ,lavender))))
    `(nerd-icons-lyellow             ((t (:foreground ,(fsdx-themes--lighten yellow 0.3)))))
    `(nerd-icons-maroon              ((t (:foreground ,maroon))))
    `(nerd-icons-orange              ((t (:foreground ,orange))))
@@ -803,9 +803,13 @@
    `(lsp-bridge-ref-font-lock-position-splitter     ((t (:inherit shadow))))
 
    ;; Makefile-mode
-   `(makefile-targets ((t (:inherit font-lock-keyword-face))))
-   `(makefile-space ((t (:background ,red))))
-   `(makefile-makepp-perl ((t (:foreground ,violet))))
+   `(makefile-targets     ((t (:inherit font-lock-keyword-face))))
+   `(makefile-space       ((t (:background ,red))))
+   `(makefile-makepp-perl ((t (:foreground ,orange))))
+
+   ;; Sh-Script
+   `(sh-quoted-exec ((t (:inherit font-lock-constant-face))))
+   `(sh-heredoc     ((t (:inherit font-lock-string-face :weight bold))))
 
    ;; Yasnippet
    `(yas-field-highlight-face ((t (:inherit match))))
@@ -841,10 +845,6 @@
    `(gt-youdao-dict-label-face           ((t (:foreground ,orange))))
    `(gt-youdao-dict-phonetic-face        ((t (:inherit font-lock-string-face))))
    `(gt-youdao-suggest-cixing-face       ((t (:inherit font-lock-warning-face))))
-
-   ;; Sh-Script
-   `(sh-quoted-exec ((t (:inherit font-lock-constant-face))))
-   `(sh-heredoc     ((t (:inherit font-lock-string-face :weight bold))))
 
    ;; END
    )
