@@ -433,14 +433,15 @@
 
    ;; Dired
    ;;;; Dired-mode
-   `(dired-directory  ((t (:foreground ,fg))))
-   `(dired-flagged    ((t (:background ,(fsdx-themes--blend-hex red bg 0.2) :foreground ,red))))
-   `(dired-header     ((t (:foreground ,blue :weight bold))))
-   `(dired-ignored    ((t (:inherit shadow))))
-   `(dired-mark       ((t (:foreground ,fg))))
-   `(dired-marked     ((t (:background ,(fsdx-themes--blend-hex yellow bg 0.2) :foreground ,yellow))))
-   `(dired-perm-write ((t (:foreground ,cyan))))
-   `(dired-symlink    ((t (:underline t))))
+   `(dired-broken-symlink ((t (:inherit dired-symlink :foreground ,red))))
+   `(dired-directory      ((t (:foreground ,fg))))
+   `(dired-flagged        ((t (:background ,(fsdx-themes--blend-hex red bg 0.2) :foreground ,red))))
+   `(dired-header         ((t (:foreground ,blue :weight bold))))
+   `(dired-ignored        ((t (:inherit shadow))))
+   `(dired-mark           ((t (:foreground ,fg))))
+   `(dired-marked         ((t (:background ,(fsdx-themes--blend-hex yellow bg 0.2) :foreground ,yellow))))
+   `(dired-perm-write     ((t (:foreground ,cyan))))
+   `(dired-symlink        ((t (:underline t))))
 
    ;;;; Diredfl
    `(diredfl-autofile-name          ((t (:inherit shadow))))
@@ -814,6 +815,11 @@
 
    ;; Yasnippet
    `(yas-field-highlight-face ((t (:inherit match))))
+
+   ;; Tempel
+   `(tempel-default ((t (:background ,(fsdx-themes--blend-hex blue bg 0.1) :foreground ,(fsdx-themes--blend-hex blue fg 0.6) :weight bold))))
+   `(tempel-field   ((t (:background ,(fsdx-themes--blend-hex magenta bg 0.1) :foreground ,(fsdx-themes--blend-hex magenta fg 0.6) :weight bold))))
+   `(tempel-form    ((t (:background ,(fsdx-themes--blend-hex green bg 0.1) :foreground ,(fsdx-themes--blend-hex green fg 0.6) :weight bold))))
 
    ;; Elfeed
    `(elfeed-log-debug-level-face     ((t (:foreground ,context-color))))
