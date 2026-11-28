@@ -24,6 +24,8 @@
 
 ;;; Code:
 
+(require 'fsdx-themes)
+
 (deftheme fsdx-solarized-light "A custom solarized-light theme by fsdx")
 
 ;; Colors
