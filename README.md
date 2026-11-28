@@ -20,6 +20,18 @@ fsdx-solarized-light-theme
 
 ![screenshot of fsdx-solarized-light-theme](screenshots/fsdx-solarized-light-theme.png)
 
-# Installation
+## Try out
 
-To use this theme, you can copy the files to your configuration or clone or otherwise download the repo and put it into your load path.
+You simply try these thmese out by cloning this repository and load
+`examples/tryout.el` with emacs.
+
+```sh
+git clone repository_url
+cd fsdx-themes/
+emacs -l examples/tryout.el
+```
+
+## Installation
+
+Now this package is not in any packages repositories, so you have to
+download the repository and put it into your load-path manually.
