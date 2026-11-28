@@ -6,17 +6,21 @@ as my dark theme and
 [doom-solarized-light-theme](https://github.com/doomemacs/themes/blob/master/themes/doom-solarized-light-theme.el)
 as my light theme.
 
-I enjoy using them but I want to add various personal preferences and add faces for packages I'm using.
+I enjoy using them but I want to add various personal preferences and
+add faces for packages I'm using.
 
-So I take this two themes out of doom-themes package and make some modification.
+So I take this two themes out of doom-themes package and make some
+modification.
 
-# Screenshot
+## Screenshot
 
-fsdx-moonlight-theme
+Here are the screenshots with `emacs -Q -l example/tryout.el`.
+
+fsdx-moonlight-theme:
 
 ![screenshot of fsdx-moonlight-theme](screenshots/fsdx-moonlight-theme.png)
 
-fsdx-solarized-light-theme
+fsdx-solarized-light-theme:
 
 ![screenshot of fsdx-solarized-light-theme](screenshots/fsdx-solarized-light-theme.png)
 
