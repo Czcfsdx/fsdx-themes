@@ -111,7 +111,7 @@
    `(font-lock-doc-face                  ((t (:inherit font-lock-comment-face))))
    `(font-lock-function-call-face        ((t (:foreground ,fg))))
    `(font-lock-function-name-face        ((t (:foreground ,fg))))
-   `(font-lock-keyword-face              ((t (:foreground ,magenta))))
+   `(font-lock-keyword-face              ((t (:foreground ,magenta :weight bold))))
    `(font-lock-negation-char-face        ((t (:inherit font-lock-operator-face))))
    `(font-lock-number-face               ((t (:foreground ,number-color))))
    `(font-lock-operator-face             ((t (:foreground ,fg-alt))))
@@ -184,8 +184,8 @@
 
    ;;;; Woman
    `(woman-addition ((t (:foreground ,orange))))
-   `(woman-bold     ((t (:inherit bold :foreground ,blue))))
-   `(woman-italic   ((t (:inherit underline :foreground ,magenta))))
+   `(woman-bold     ((t (:inherit Man-overstrike))))
+   `(woman-italic   ((t (:inherit Man-underline))))
 
    ;; Transient
    `(transient-disabled-suffix ((t (:inherit error :weight bold))))
@@ -220,7 +220,7 @@
    `(custom-modified                ((t (:inherit custom-changed))))
    `(custom-group-tag               ((t (:foreground ,blue :weight bold))))
    `(custom-group-tag-1             ((t (:inherit custom-group-tag :weight normal))))
-   `(custom-group-subtitle          ((t (:foreground ,violet))))
+   `(custom-group-subtitle          ((t (:inherit default :weight bold))))
    `(custom-invalid                 ((t (:foreground ,red))))
    `(custom-rogue                   ((t (:inherit default :strike-through t))))
    `(custom-saved                   ((t (:foreground ,green))))
@@ -236,8 +236,8 @@
     ;;;; 1. Line number faces must explicitly disable its text style attributes
     ;;;;    because nearby faces may "bleed" into the line numbers otherwise.
     ;;;; 2. All other line number plugin faces should &inherit from these.
-    `(line-number ((t (:inherit default :background ,(fsdx-themes--darken bg 0.1) :foreground ,base5 :distant-foreground unspecified :weight normal :slant unspecified :underline unspecified :strike-through unspecified))))
-    `(line-number-current-line ((t (:inherit default :background ,(fsdx-themes--darken bg 0.1) :foreground ,orange :distant-foreground unspecified :weight bold :slant unspecified :underline unspecified :strike-through unspecified))))
+    `(line-number ((t (:inherit default :background ,(fsdx-themes--darken bg 0.1) :foreground ,base6 :distant-foreground unspecified :weight normal :slant unspecified :underline unspecified :strike-through unspecified))))
+    `(line-number-current-line ((t (:inherit default :background ,(fsdx-themes--darken bg 0.1) :foreground ,number-color :distant-foreground unspecified :weight bold :slant unspecified :underline unspecified :strike-through unspecified))))
 
    ;; Isearch
    `(lazy-highlight ((t (:background ,(fsdx-themes--darken blue 0.5) :foreground ,fg))))
@@ -249,7 +249,7 @@
    `(hl-line             ((t (:background ,base4 :extend t))))
 
    ;; Show Paren
-   `(show-paren-match    ((t (:background ,bg-alt :foreground ,fg :underline t :weight bold))))
+   `(show-paren-match    ((t (:background ,bg :foreground ,fg :underline t :weight bold))))
    `(show-paren-mismatch ((t (:inherit show-paren-match :foreground ,red))))
 
    ;; Flymake
@@ -489,7 +489,7 @@
    `(magit-diff-base                   ((t (:background ,(fsdx-themes--blend-hex vc-change-color bg 0.1) :foreground ,(fsdx-themes--darken vc-change-color 0.2) :extend t))))
    `(magit-diff-base-heading           ((t (:background ,vc-change-color :foreground ,bg))))
    `(magit-diff-base-highlight         ((t (:inherit diff-changed))))
-   `(magit-diff-context                ((t (:background ,bg :foreground ,(fsdx-themes--darken fg 0.4) :extend t))))
+   `(magit-diff-context                ((t (:inherit shadow))))
    `(magit-diff-context-highlight      ((t (:inherit diff-context))))
    `(magit-diff-file-heading           ((t (:background ,bg :foreground ,fg :weight bold :extend t))))
    `(magit-diff-file-heading-selection ((t (:inherit magit-diff-file-heading :foreground ,magenta))))
@@ -527,7 +527,7 @@
    `(magit-refname                     ((t (:foreground ,context-color))))
    `(magit-section-heading             ((t (:foreground ,blue :extend t :weight bold))))
    `(magit-section-heading-selection   ((t (:inherit magit-section-heading :foreground ,magenta))))
-   `(magit-section-highlight           ((t (:background ,base4))))
+   `(magit-section-highlight           ((t (:inherit hl-line))))
    `(magit-section-secondary-heading   ((t (:inherit magit-section-heading :foreground ,violet))))
    `(magit-sequence-drop               ((t (:foreground ,red))))
    `(magit-sequence-head               ((t (:foreground ,blue))))
@@ -546,7 +546,7 @@
    `(diff-added               ((t (:background ,(fsdx-themes--blend-hex vc-add-color bg 0.2) :foreground ,vc-add-color :weight bold :extend t))))
    `(diff-changed             ((t (:background ,(fsdx-themes--blend-hex vc-change-color bg 0.2) :foreground ,vc-change-color :weight bold :extend t))))
    `(diff-changed-unspecified ((t (:inherit diff-changed :background ,bg))))
-   `(diff-context             ((t (:background ,bg-alt :foreground ,fg :extend t))))
+   `(diff-context             ((t (:background ,bg-alt :foreground ,context-color :extend t))))
    `(diff-file-header         ((t (:inherit diff-header :weight bold))))
    `(diff-header              ((t (:background ,bg :foreground ,fg :extend t))))
    `(diff-hunk-header         ((t (:background ,bg :foreground ,yellow :extend t))))
@@ -663,7 +663,7 @@
    ;;;; Markdown
    `(markdown-code-face               ((t (:background ,base2 :extend t))))
    `(markdown-footnote-marker-face    ((t (:inherit markdown-link-face))))
-   `(markdown-gfm-checkbox-face       ((t (:foreground ,yellow))))
+   `(markdown-gfm-checkbox-face       ((t (:foreground ,green))))
    `(markdown-header-face             ((t (:foreground ,fg))))
    `(markdown-header-face-1           ((t (:inherit outline-1))))
    `(markdown-header-face-2           ((t (:inherit outline-2))))
@@ -678,7 +678,8 @@
    `(markdown-html-tag-name-face      ((t (:inherit font-lock-keyword-face))))
    `(markdown-link-title-face         ((t (:inherit default))))
    `(markdown-markup-face             ((t (:foreground ,fg-alt))))
-   `(markdown-metadata-key-face       ((t (:foreground ,context-color))))
+   `(markdown-metadata-key-face       ((t (:foreground ,green))))
+   `(markdown-metadata-value-face     ((t (:foreground ,magenta))))
    `(markdown-reference-face          ((t (:inherit markdown-link-face))))
 
    ;;;; Markdown-ts (builtin in Emacs 31.1)
@@ -691,8 +692,8 @@
    `(markdown-ts-heading-5      ((t (:inherit outline-5))))
    `(markdown-ts-heading-6      ((t (:inherit outline-6))))
    `(markdown-ts-list-marker    ((t (:foreground ,fg-alt))))
-   `(markdown-ts-task-checked   ((t (:foreground ,yellow))))
-   `(markdown-ts-task-unchecked ((t (:foreground ,yellow))))
+   `(markdown-ts-task-checked   ((t (:foreground ,green))))
+   `(markdown-ts-task-unchecked ((t (:inherit markdown-ts-task-checked))))
 
    ;;;; Latex
    `(TeX-error-description-error          ((t (:inherit error :weight bold))))
@@ -724,15 +725,15 @@
    `(org-block                    ((t (:background ,base2))))
    `(org-block-begin-line         ((t (:inherit org-block :foreground ,context-color))))
    `(org-block-end-line           ((t (:inherit org-block-begin-line))))
-   `(org-checkbox                 ((t (:foreground ,yellow))))
+   `(org-checkbox                 ((t (:foreground ,green))))
    `(org-checkbox-statistics-done ((t (:inherit org-done))))
    `(org-checkbox-statistics-todo ((t (:inherit org-todo))))
    `(org-cite                     ((t (:foreground ,(fsdx-themes--blend-hex teal fg 0.9)))))
    `(org-cite-key                 ((t (:foreground ,(fsdx-themes--blend-hex teal fg 0.6) :underline t))))
-   `(org-code                     ((t (:inherit org-block :foreground ,orange))))
+   `(org-code                     ((t (:inherit (org-block font-lock-constant-face)))))
    `(org-date                     ((t (:foreground ,yellow))))
-   `(org-document-info            ((t (:inherit font-lock-string-face))))
-   `(org-document-info-keyword    ((t (:inherit org-meta-line))))
+   `(org-document-info            ((t (:foreground ,magenta))))
+   `(org-document-info-keyword    ((t (:foreground ,green))))
    `(org-document-title           ((t (:inherit org-document-info :weight bold))))
    `(org-done                     ((t (:inherit org-headline-done :weight bold))))
    `(org-drawer                   ((t (:foreground ,context-color))))
@@ -740,7 +741,7 @@
    `(org-footnote                 ((t (:inherit org-link))))
    `(org-formula                  ((t (:inherit org-table))))
    `(org-headline-done            ((t (:inherit shadow))))
-   `(org-latex-and-related        ((t (:foreground ,green))))
+   `(org-latex-and-related        ((t (:inherit font-lock-string-face))))
    `(org-link                     ((t (:inherit link :foreground ,blue))))
    `(org-macro                    ((t (:foreground ,violet))))
    `(org-meta-line                ((t (:foreground ,context-color))))
@@ -762,9 +763,9 @@
    `(org-agenda-dimmed-todo-face   ((t (:inherit shadown))))
    `(org-agenda-done               ((t (:inherit org-done))))
    `(org-agenda-structure          ((t (:foreground ,magenta))))
-   `(org-schedule                  ((t (:foreground ,fg))))
-   `(org-scheduled-previously      ((t (:foreground ,base8))))
-   `(org-scheduled-today           ((t (:foreground ,base7))))
+   `(org-scheduled                 ((t (:foreground ,fg))))
+   `(org-scheduled-previously      ((t (:inherit org-scheduled))))
+   `(org-scheduled-today           ((t (:inherit org-scheduled))))
    `(org-sexp-date                 ((t (:foreground ,fg))))
    `(org-time-grid                 ((t (:inherit shadow))))
    `(org-upcoming-deadline         ((t (:foreground ,(fsdx-themes--blend-hex fg bg 0.8)))))
