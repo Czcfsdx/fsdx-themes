@@ -60,6 +60,19 @@ See more information in `flash-face-bell-function'"
   (let ((pulse-face-duration 0.15))
     (flash-face-bell-function)))
 
+;;; Randomly load
+(defconst fsdx-themes-items
+  '(fsdx-moonlight
+    fsdx-solarized-light)
+  "Symbols of fsdx themes.")
+
+;;;###autoload
+(defun fsdx-themes-load-random ()
+  "Load a fsdx theme at random."
+  (interactive)
+  (let ((theme (nth (random (length fsdx-themes-items)) fsdx-themes-items)))
+    (load-theme theme :no-confirm)))
+
 ;;; Add to custom-theme-load-path
 ;;;###autoload
 (and load-file-name

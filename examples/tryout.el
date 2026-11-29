@@ -18,6 +18,12 @@
 ;; Disabled all enabled themes
 (mapc #'disable-theme custom-enabled-themes)
 
-;; Load the theme that you want to try out
-(load-theme 'fsdx-moonlight t)
+;; Load a theme at random
+(unless (fboundp 'fsdx-themes-load-random)
+    (autoload (function fsdx-themes-load-random) "fsdx-themes"))
+(fsdx-themes-load-random)
+
+;; Pick a theme you want to try out and uncomment it to load.
+;; Don't forget to comment the randomly loading code above.
+;; (load-theme 'fsdx-moonlight t)
 ;; (load-theme 'fsdx-solarized-light t)
