@@ -1,7 +1,6 @@
 ;;; fsdx-solarized-light-theme.el --- A custom solarized-light-theme by fsdx  -*- lexical-binding: t; -*-
 ;; Copyright (C) 2026 by fsdx
 ;; Authors: fsdx
-;; URL: https://github.com/Czcfsdx/fsdx-themes
 ;; Package-Requires: ((emacs "31.1"))
 ;;
 ;; This program is free software: you can redistribute it and/or
