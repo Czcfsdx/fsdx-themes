@@ -25,7 +25,12 @@
 
 (require 'fsdx-themes)
 
-(deftheme fsdx-moonlight "A custom moonlight theme by fsdx")
+;;;###autoload
+(deftheme fsdx-moonlight
+  "A custom moonlight theme by fsdx"
+  :background-mode 'dark
+  :family 'fsdx
+  :kind 'color-scheme)
 
 ;; Colors
 (let* ((bg     "#212337")

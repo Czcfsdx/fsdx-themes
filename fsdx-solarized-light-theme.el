@@ -25,7 +25,12 @@
 
 (require 'fsdx-themes)
 
-(deftheme fsdx-solarized-light "A custom solarized-light theme by fsdx")
+;;;###autoload
+(deftheme fsdx-solarized-light
+  "A custom solarized-light theme by fsdx"
+  :background-mode 'light
+  :family 'fsdx
+  :kind 'color-scheme)
 
 ;; Colors
 (let* ((bg     "#fdf6e3")
