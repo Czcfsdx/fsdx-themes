@@ -87,7 +87,7 @@
 
   (custom-theme-set-variables
    'fsdx-solarized-light
-   `(frame-brackground-mode (quote light))
+   `(frame-background-mode 'light)
    `(flash-face-faces '(mode-line-active))
    `(flash-face-attributes '(:background ,red :foreground ,red))
    `(ring-bell-function #'fsdx-themes--ring-bell-function)

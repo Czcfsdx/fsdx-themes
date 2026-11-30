@@ -80,7 +80,7 @@
 
   (custom-theme-set-variables
    'fsdx-moonlight
-   `(frame-brackground-mode (quote dark))
+   `(frame-background-mode  'dark)
    `(flash-face-faces '(mode-line-active))
    `(flash-face-attributes '(:background ,red :foreground ,red))
    `(ring-bell-function #'fsdx-themes--ring-bell-function)
